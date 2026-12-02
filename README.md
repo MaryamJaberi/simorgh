@@ -1,4 +1,3 @@
 # simorgh
 
-Encrypted share. Opens only with a password; without it the server holds scrambled data.
-Updated daily from the main repository.
+پَرِ سیمرغ دیگر رمز ندارد. نسخهٔ باز: https://maryamjaberi.github.io/daneshsara/simorgh/par/
